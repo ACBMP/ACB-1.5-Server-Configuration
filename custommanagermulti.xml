@@ -110,7 +110,7 @@
                 <Handle propertyName="UnlockableRef" objID="1465208280"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="15"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -118,7 +118,7 @@
                 <Handle propertyName="UnlockableRef" objID="1465208286"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="25"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -126,7 +126,7 @@
                 <Handle propertyName="UnlockableRef" objID="1465208284"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="35"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -134,7 +134,7 @@
                 <Handle propertyName="UnlockableRef" objID="1465208285"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="45"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -158,7 +158,7 @@
                 <Handle propertyName="UnlockableRef" objID="995434459"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="12"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -166,7 +166,7 @@
                 <Handle propertyName="UnlockableRef" objID="2282110158"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="35"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -174,7 +174,7 @@
                 <Handle propertyName="UnlockableRef" objID="2282110216"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="50"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -190,7 +190,7 @@
                 <Handle propertyName="UnlockableRef" objID="995434460"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="23"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -198,7 +198,7 @@
                 <Handle propertyName="UnlockableRef" objID="2282110175"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="40"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
@@ -206,7 +206,7 @@
                 <Handle propertyName="UnlockableRef" objID="2282110222"/>
                 <Pointer propertyName="UnlockConditionRef" classID="1688405200">
                     <UnlockConditionLevel memberName="UnlockConditionRef">
-                        <Level value="50"/>
+                        <Level value="1"/>
                     </UnlockConditionLevel>
                 </Pointer>
             </UnlockableUnlockCondition>
